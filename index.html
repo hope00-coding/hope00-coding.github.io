@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Umut Akbudak | Raporlama, otomasyon ve web</title>
+<meta name="description" content="Gazimağusa'da yazılım mühendisi. Elle hazırlanan raporları otomatik panellere çeviriyorum, işletmelere web sitesi ve belgeleri dışarı çıkarmadan çalışan yapay zekâ asistanı kuruyorum.">
+<style>
+:root{--bg:#fbfaf7;--ink:#1c2128;--muted:#5d6672;--line:#e3e0d8;--accent:#1f5f8b;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#15181c;--ink:#e9ecef;--muted:#a3abb5;--line:#2b3138;--accent:#7fb6dc;--card:#1c2026}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:820px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:2rem;line-height:1.25;margin:0 0 12px}
+h2{font-size:1.25rem;margin:48px 0 14px}
+h3{font-size:1.05rem;margin:0 0 6px}
+p{margin:0 0 12px}
+.lead{font-size:1.1rem;color:var(--muted)}
+a{color:var(--accent)}
+.cards{display:grid;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.card .who{font-size:.9rem;color:var(--muted);margin-bottom:8px}
+.card ul{margin:8px 0 0 18px;padding:0}
+.proof{border-left:3px solid var(--accent);padding:2px 0 2px 14px;margin:14px 0}
+.proof b{display:block}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;padding-left:34px;position:relative;margin-bottom:10px}
+.steps li:before{content:counter(s);position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;background:var(--accent);color:var(--bg);font-size:.85rem;display:flex;align-items:center;justify-content:center}
+.contact{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+.contact a{font-weight:600}
+footer{margin-top:40px;font-size:.85rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Her ay elle hazırladığınız raporu bir kere kurulan bir panele çevireyim.</h1>
+<p class="lead">Merhaba, ben Umut. Gazimağusa'da yaşıyorum, DAÜ Yazılım Mühendisliği'nden Şubat 2027'de mezun oluyorum. Microsoft'ta veri mühendisliği stajı yaptım. Küçük ve orta ölçekli işletmelerde tekrar eden Excel, raporlama ve belge işlerini otomatikleştiriyorum.</p>
+
+<h2>Neler yapıyorum</h2>
+<div class="cards">
+
+<div class="card">
+<h3>1. Otomatik raporlama paneli</h3>
+<div class="who">Muhasebe büroları, oteller, rent a car, inşaat ve emlak firmaları için</div>
+<p>Excel'lerinizi, muhasebe ya da rezervasyon programınızdan aldığınız dosyaları tek yerde topluyorum. Rapor her sabah kendiliğinden güncelleniyor, telefonda da açılıyor.</p>
+<ul>
+<li>Örnek: günlük doluluk ve gelir, araç başına kazanç, tahsilat takibi, müşteri bazlı aylık özet</li>
+<li>Araçlar: Power BI, SQL, Python</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>2. Belgeleriniz için yapay zekâ asistanı (dışarı veri gitmeden)</h3>
+<div class="who">Hukuk büroları, klinikler, muhasebe büroları için</div>
+<p>Sözleşme, yönetmelik, prosedür ya da hasta bilgilendirme dokümanlarınızı kendi bilgisayarınızda çalışan bir asistana yüklüyorum. "Bu sözleşmede fesih şartı ne?" diye soruyorsunuz, cevap hangi belgenin hangi sayfasından geldiğiyle birlikte geliyor. İnternete ya da bulut servisine hiçbir belge gönderilmiyor.</p>
+<ul>
+<li>Araçlar: Microsoft Foundry Local, yerel dil modeli, SQLite</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>3. Web sitesi</h3>
+<div class="who">Yeni açılan ya da sitesi eskimiş işletmeler için</div>
+<p>Telefonda düzgün görünen, hızlı açılan, Google'da bulunabilen bir site. İsterseniz rezervasyon ya da teklif formu, WhatsApp butonu ve basit bir yönetim paneli de ekliyorum.</p>
+<ul>
+<li>Örnek çalışma: <a href="https://hope00-coding.github.io/ajans-labs/">The Fuel Agency konsept sitesi</a></li>
+<li>Araçlar: React, JavaScript</li>
+</ul>
+</div>
+
+</div>
+
+<h2>Daha önce yaptıklarımdan</h2>
+
+<div class="proof">
+<b>Arch of Sigma, veri analizi stajı (2026)</b>
+Raporlar için her seferinde elle yapılan veri toplama, temizleme ve hazırlama işini tek bir Python akışına bağladım. Bu iş için harcanan süre yaklaşık %70 azaldı, raporlar her seferinde aynı tutarlılıkta çıkmaya başladı.
+</div>
+
+<div class="proof">
+<b>Metrosan, yazılım mühendisliği stajı (2025)</b>
+Parçalar elle ölçülüp deftere yazılıyordu. Kamerayla ölçüm yapan, parçanın uygun olup olmadığını anında söyleyen ve kalite ekibine raporu kendisi hazırlayan bir sistem kurdum (Python, OpenCV).
+</div>
+
+<div class="proof">
+<b>Microsoft CSU Türkiye, veri mühendisliği stajı (2026)</b>
+Kurum içi belgelerin dışarıya gönderilmeden sorgulanabildiği yerel bir yapay zekâ asistanı geliştirdim. Kodu açık: <a href="https://github.com/hope00-coding/Microsoft---Azure-Foundry-Local-LLM">github.com/hope00-coding</a>
+</div>
+
+<h2>Nasıl çalışıyoruz</h2>
+<ol class="steps">
+<li>20 dakikalık bir görüşme yapıyoruz, ya da ofisinize geliyorum. Şu an elle yapılan işi bana gösteriyorsunuz.</li>
+<li>Ne yapılabileceğini, ne kadar süreceğini ve fiyatını tek sayfada yazıp gönderiyorum.</li>
+<li>Küçük bir parçayla başlıyoruz. Beğenirseniz devam ediyoruz.</li>
+<li>Kurulumdan sonra ilk ay çıkan sorunları ücretsiz düzeltiyorum.</li>
+</ol>
+
+<h2>İletişim</h2>
+<div class="contact">
+<p>Mağusa, İskele, Lefkoşa ve Girne'de yüz yüze görüşebilirim, diğer yerler için çevrim içi.</p>
+<p>WhatsApp / telefon: <a href="https://wa.me/905391113093">+90 539 111 30 93</a><br>
+E-posta: <a href="mailto:umutmenguakbudak@gmail.com">umutmenguakbudak@gmail.com</a><br>
+LinkedIn: <a href="https://www.linkedin.com/in/umutmenguakbudak">linkedin.com/in/umutmenguakbudak</a></p>
+</div>
+
+<footer>Umut Mengü Akbudak · Gazimağusa</footer>
+</div>
+</body>
+</html>
